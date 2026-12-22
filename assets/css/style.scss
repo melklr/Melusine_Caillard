@@ -105,7 +105,13 @@ h3 { font-size: 17px; }
 
 .section-label { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .section-content { max-width: 680px; }
-.section-content p { margin: 0 0 20px; font-size: 17px; }
+.section-content p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
 
 .link-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .button {
