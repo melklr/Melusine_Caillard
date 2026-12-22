@@ -14,8 +14,9 @@ title: About
 <section class="section">
   <div class="section-label">About me</div>
   <div class="section-content">
-    <p>I am a French engineer and PhD student working at the intersection of natural language processing and technology foresight. After graduating from ESME Sudria, I began a CIFRE PhD jointly conducted at Sorbonne Université, Arts et Métiers and IKOS Consulting.</p>
-    <p>My work combines machine learning, design theory and semantic analysis to detect emerging trends, assess innovation maturity and map future possibilities in sectors such as rail transport and energy.</p>
+    <p>I am a French engineer and PhD researcher working at the intersection of natural language processing, computational linguistics and technology foresight. After graduating from ESME Sudria, I began a CIFRE PhD in 2025, jointly conducted at Sorbonne Université, Arts et Métiers and IKOS Consulting.</p>
+
+</p>My research explores how textual data can support technology foresight and innovation studies. Combining machine learning, corpus linguistics, semantic analysis and design theory, I investigate how technological knowledge can be extracted, structured and interpreted from heterogeneous textual sources. My work particularly focuses on identifying linguistic indicators of technological maturity, characterizing technological trajectories and developing interpretable computational methods to support strategic decision-making and innovation.</p>
     <div class="link-row">
       <a class="button" href="{{ '/publications/' | relative_url }}">Explore publications <span aria-hidden="true">↗</span></a>
       <a class="button button-secondary" href="{{ '/cv/' | relative_url }}">View CV</a>
